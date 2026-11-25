@@ -2,7 +2,7 @@
    说明：只在 https 或 localhost 下生效；本地 file:// 打开时浏览器不会注册，页面照旧可用。
    发布后首次联网打开会缓存全部资源，之后断网可完整使用。 */
 
-var CACHE = 'sport-checkin-v1125h';
+var CACHE = 'sport-checkin-v1125i';
 
 // 需要预缓存的核心骨架（图片按需缓存，避免首次安装下载 50 张大图）
 var CORE = [
