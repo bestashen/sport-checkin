@@ -1,0 +1,16 @@
+{
+  "name": "运动打卡",
+  "short_name": "打卡",
+  "description": "个人运动打卡",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#faf9f7",
+  "theme_color": "#faf9f7",
+  "icons": [
+    { "src": "./app-icon-192.webp", "sizes": "192x192", "type": "image/webp", "purpose": "any" },
+    { "src": "./app-icon-512.webp", "sizes": "512x512", "type": "image/webp", "purpose": "any" },
+    { "src": "./app-icon-512.webp", "sizes": "512x512", "type": "image/webp", "purpose": "maskable" }
+  ]
+}
