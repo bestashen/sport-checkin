@@ -1,6 +1,6 @@
 {
   "name": "运动打卡",
-  "short_name": "打卡",
+  "short_name": "运动打卡",
   "description": "个人运动打卡",
   "start_url": "./index.html",
   "scope": "./",
